@@ -1,0 +1,123 @@
+/* App.css */
+
+/* General body and container */
+.app-container {
+  min-height: 100vh;
+  background-color: #f3f4f6; /* Tailwind gray-100 */
+  padding: 1.5rem; /* p-6 */
+  font-family: sans-serif;
+}
+
+/* Headings */
+.app-container h1 {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: 700; /* font-bold */
+  margin-bottom: 1.5rem; /* mb-6 */
+  text-align: center;
+}
+
+.section {
+  background-color: #ffffff; /* bg-white */
+  padding: 1.5rem; /* p-6 */
+  border-radius: 0.5rem; /* rounded */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* shadow-md */
+  margin-bottom: 1.5rem; /* mb-6 */
+}
+
+/* Section headings */
+.section h2 {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 600; /* font-semibold */
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+/* Inputs */
+.input-field {
+  border: 1px solid #d1d5db; /* border */
+  padding: 0.5rem; /* p-2 */
+  border-radius: 0.375rem; /* rounded */
+  width: 100%;
+}
+
+/* Buttons */
+.button {
+  padding: 0.5rem 1rem; /* px-4 py-2 */
+  border-radius: 0.375rem; /* rounded */
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.button-blue {
+  background-color: #3b82f6; /* bg-blue-500 */
+}
+
+.button-blue:hover {
+  background-color: #2563eb; /* hover:bg-blue-600 */
+}
+
+.button-green {
+  background-color: #10b981; /* bg-green-500 */
+}
+
+.button-green:hover {
+  background-color: #059669; /* hover:bg-green-600 */
+}
+
+.button-purple {
+  background-color: #8b5cf6; /* bg-purple-500 */
+}
+
+.button-purple:hover {
+  background-color: #7c3aed; /* hover:bg-purple-600 */
+}
+
+/* Upload & chat containers */
+.flex {
+  display: flex;
+  gap: 0.5rem; /* gap-2 */
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+@media (min-width: 768px) {
+  .md-flex-row {
+    flex-direction: row;
+  }
+  .md-w-1-2 {
+    width: 50%;
+  }
+}
+
+/* Chat box */
+.chat-box {
+  max-height: 24rem; /* max-h-96 */
+  overflow-y: auto;
+  margin-bottom: 1rem; /* mb-4 */
+  border: 1px solid #d1d5db;
+  padding: 1rem;
+  border-radius: 0.375rem;
+}
+
+.chat-message {
+  margin-bottom: 0.75rem; /* mb-3 */
+}
+
+.chat-message .user-label {
+  font-weight: 700;
+}
+
+.chat-message .bot-label {
+  font-weight: 700;
+  color: #2563eb; /* blue-600 */
+}
+
+.flex-1 {
+  flex: 1;
+}

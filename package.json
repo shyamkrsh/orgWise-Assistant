@@ -1,0 +1,38 @@
+{
+  "name": "orgchatbot",
+  "version": "1.0.0",
+  "description": "Organization Knowledge Chatbot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chatbot",
+    "organization",
+    "ai",
+    "gemini",
+    "chromadb"
+  ],
+  "author": "Shyam Kr. Sharma",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@chroma-core/default-embed": "^0.1.8",
+    "@google/generative-ai": "^0.24.1",
+    "@xenova/transformers": "^2.17.2",
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "chromadb": "^3.0.14",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "mammoth": "^1.10.0",
+    "multer": "^2.0.2",
+    "pdf-parse": "^1.1.1",
+    "pdf2pic": "^3.2.0",
+    "tesseract.js": "^6.0.1"
+  }
+}
